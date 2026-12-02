@@ -4,13 +4,11 @@ url: https://ylknight.github.io
 
 # Owner/author information
 owner:
-  name: Guang Yang
+  name: Guang Yang (杨光)
   avatar: Icon.jpg
 #  bio:
   email: guangyang@cuhk.edu.hk
   # Social networking links are used in author-bio sidebar. Update and remove as you like.
-  # twitter: 7Welkin
-  # facebook: caihanlin2002
   github: YLKnight
   # linkedin: hanlincai
   scholar: https://scholar.google.com/citations?user=qLFk50MAAAAJ&hl=en
@@ -27,8 +25,8 @@ owner:
 links:
   - title: Home
     url: /
-  - title: 中
-    url: /Chinese
+#  - title: 中
+#    url: /Chinese
 #  - title: Publications
 #    url: /publications/
 
