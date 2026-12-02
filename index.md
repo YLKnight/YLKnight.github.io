@@ -4,7 +4,7 @@ layout: page
 
 ## About Me
 
-Here is **Guang Yang, (杨光)**.
+Here is **Guang Yang (杨光)**.
 
 I am an Assistant Professor in the Department of Statistics and Data Science at Shenzhen University.
 Previously, I was a Postdoctoral Fellow in the Department of Statistics and Data Science at The Chinese University of Hong Kong, working with Prof. Junhui Wang.
