@@ -6,6 +6,16 @@
 <!-- {% if site.owner.email %}<p style="text-indent:0;margin-top:1.5em;"><a href="mailto:{{ site.owner.email }}" target="_blank"><i class="icon-mail"></i> Email</a></p>{% endif %} -->
 {% if site.owner.email %}<p style="text-indent:0;margin-top:1.5em;"><i class="icon-mail"></i> Email: {{ site.owner.email }}</p>{% endif %}
 
+{% if site.owner.location %}
+<p style="text-indent:0;">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:middle;" aria-hidden="true">
+    <path d="M12 22S5 15 5 9a7 7 0 0 1 14 0c0 6-7 13-7 13z"></path>
+    <circle cx="12" cy="9" r="2"></circle>
+  </svg>
+  Location: {{ site.owner.location | escape }}
+</p>
+{% endif %}
+
 {% if site.owner.twitter %}<p style="text-indent:0;"><a href="https://twitter.com/{{ site.owner.twitter }}"><i class="icon-twitter"></i> Twitter</a></p>{% endif %}
 
 {% if site.owner.facebook %}<p style="text-indent:0;"><a href="https://facebook.com/{{ site.owner.facebook }}"><i class="icon-facebook"></i> Facebook</a></p>{% endif %}
