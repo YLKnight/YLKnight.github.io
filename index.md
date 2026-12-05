@@ -15,6 +15,15 @@ My current research interests focus on statistical machine learning and medical 
 
 ---
 
+## Experience
+
+- **2026.12 - Present:** Assistant Professor, Department of Statistics and Data Science, Shenzhen University
+- **2024.09 - 2026.11:** Postdoctoral Fellow, Department of Statistics and Data Science, The Chinese University of Hong Kong
+
+<br>
+
+---
+
 ## Education
 
 - **2020.09 - 2024.08:** PhD, School of Data Science, City University of Hong Kong
