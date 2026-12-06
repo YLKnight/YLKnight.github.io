@@ -7,7 +7,7 @@ title: Publications
 ## Journals
 
 - **Yang, G.** and Wang, J. Dimension Reduction for Relational Data with Covariates. Under review.
-- **Yang, G.**, Lin, L., Feng, L., Wang, F. and Wang, J. Understanding Partial Transfer in CNNs via Kronecker Product Regression. Under review.
+- **Yang, G.**, Lin, L., Feng, L., Wang, F. and Wang, J. Understanding Pre-trained Models via Kronecker Product Regression. Under review.
 - **Yang, G.**, Shi, W., Cao, Y. and Feng, L. (2026). Learning CNN Filters via Generalized Stein's Method. Annals of Applied Statistics. To appear. [[IMS](https://imstat.org/journals-and-publications/annals-of-applied-statistics/)][[arXiv](https://arxiv.org/abs/2609.02875)]
 - **Yang, G.** and Feng, L. (2025). Region Detection and Image Clustering via Sparse Kronecker Product Decomposition. Computational Statistics and Data Analysis. [[Elsevier](https://www.sciencedirect.com/science/article/pii/S0167947325001021)]
 - Feng, L.<sup>#</sup> and **Yang, G.**<sup>#</sup> (2023). Deep Kronecker Network. Biometrika. [[OUP](https://doi.org/10.1093/biomet/asad049)][[arXiv](https://arxiv.org/abs/2210.13327)]
