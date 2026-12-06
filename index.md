@@ -1,3 +1,11 @@
+<style>
+@media only screen and (min-width: 37.5em) {
+  #main article {
+    width: 60%;
+  }
+}
+</style>
+
 ---
 layout: page
 ---
