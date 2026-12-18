@@ -10,9 +10,10 @@ owner:
   location: Shenzhen
   email: guang.yang@szu.edu.cn
   # Social networking links are used in author-bio sidebar. Update and remove as you like.
+  scholar: https://scholar.google.com/citations?user=qLFk50MAAAAJ&hl=en
   github: YLKnight
   linkedin: yangguangyud
-  scholar: https://scholar.google.com/citations?user=qLFk50MAAAAJ&hl=en
+
 
 # Analytics and webmaster tools stuff goes here
 # https://search.google.com/search-console/ownership
